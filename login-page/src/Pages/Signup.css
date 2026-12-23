@@ -1,0 +1,132 @@
+
+
+.box {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #e0e7ff,
+    #f3e8ff
+  );
+  font-family: 'Times New Roman', Times, serif;
+}
+
+
+.signupcard {
+  width: 100%;
+  max-width: 650px;
+  padding: 40px 45px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 22px;
+  box-shadow: 0 15px 45px rgba(39, 61, 85, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+ 
+}
+
+.signupcard h1 {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #273d55;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+
+.signupcard p {
+  text-align: center;
+  font-size: 15px;
+  color: #64748b;
+  margin-bottom: 50px;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.grid input,
+.grid select {
+  width: 100%;
+  padding: 15px 16px;
+  font-size: 15px;
+  color: #1e293b;
+  background-color: #f8fafc;
+  border: 1.5px solid #dbe2ef;
+  border-radius: 12px;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+
+.grid input::placeholder {
+  color: #92a4bd;
+}
+
+
+.grid select {
+  cursor: pointer;
+  color: #64748b;
+}
+
+
+.grid input:focus,
+.grid select:focus {
+  border-color: #dc9658;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(102, 88, 220, 0.12);
+}
+
+
+.grid input[type="date"] {
+  color: #64748b;
+  cursor: pointer;
+}
+
+
+.terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 25px 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #475569;
+  cursor: pointer;
+}
+
+.terms input {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  accent-color: #dca358;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+
+.button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #c65c22, #c3583a);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(81, 69, 220, 0.25);
+}
+
+
+
+

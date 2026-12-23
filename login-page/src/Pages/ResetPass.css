@@ -1,0 +1,88 @@
+
+.resetcontainer {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(
+    135deg,
+    #d7cf91,
+    #f1debe,
+    #f3e8ff
+  );
+  font-family: 'Times New Roman', Times, serif;
+}
+
+
+.resetcard {
+  width: 100%;
+  max-width: 480px;
+  padding: 45px 40px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 22px;
+  box-shadow: 0 15px 45px rgba(39, 61, 85, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  transition: 0.3s ease;
+}
+
+
+.resetcard h1 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #273d55;
+  margin-bottom: 35px;
+  letter-spacing: 1px;
+}
+
+
+.resetcard label {
+ text-align: left;
+  display: block;
+  font-size: 14px;
+  color: #334155;
+  margin-bottom: 10px;
+  
+}
+
+
+.resetcard input {
+  width: 100%;
+  padding: 15px 17px;
+  font-size: 15px;
+  color: #1e293b;
+  background-color: #f8fafc;
+  border: 1.5px solid #dbe2ef;
+  border-radius: 12px;
+  outline: none;
+  box-sizing: border-box;
+  margin-bottom: 22px;
+ 
+}
+
+.resetcard input::placeholder {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+
+.button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 8px;
+  background: linear-gradient(135deg, #d47730, #ed852b);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(81, 69, 220, 0.25);
+}
+
+
+
+
